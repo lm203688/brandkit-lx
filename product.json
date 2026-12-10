@@ -1,0 +1,51 @@
+{
+  "name": "BrandKit",
+  "shortName": "BrandKit",
+  "tagline": "Brand kits: palette, typography and a brand guide",
+  "description": "Build a brand kit from a seed colour: a local colour palette, a typography pairing, a logo slot that stays on your device, and a brand guide you can export. Optionally generate a brand voice with your own key. No servers, no accounts, no telemetry.",
+  "theme": "#be185d",
+  "category": "Productivity",
+  "price": "22",
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "card",
+  "free": { "text": "3 brand kits per month", "aiLimit": "up to 20 AI generations per month" },
+  "pro": { "text": "Everything in Free, no monthly limits", "price": "$22 once" },
+  "features": [
+    "Seed colour becomes a full local palette (complementary, analogous or monochrome)",
+    "Typography pairing chosen by a local rule engine from your industry and tone",
+    "Logo file stays on your device and is embedded in your guide",
+    "Optional brand voice and tagline with your own key",
+    "Export a brand guide as Markdown or a single HTML page",
+    "Local history of your brand kits (IndexedDB)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "Local by default (IndexedDB), logo file included" },
+    { "label": "AI", "value": "Optional bring-your-own-key Gemini for brand voice" },
+    { "label": "Export", "value": "Brand guide as Markdown or HTML" },
+    { "label": "Price", "value": "$22 one-time (Pro); Free tier with soft monthly limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "BrandKit vs logo builders and brand suites",
+    "headers": ["BrandKit", "Logo builder"],
+    "rows": [
+      ["$22 once", "$15\u201325 once or subscription (typical)"],
+      ["Your assets stay on your device", "Cloud brand file"]
+    ]
+  },
+  "faq": [
+    { "q": "Does it generate a vector logo?", "a": "No. v1 stores the logo file you add and builds the rest of the kit locally. If you need a vector logo, have a designer convert your file." },
+    { "q": "Where is my brand kit stored?", "a": "On your device in IndexedDB, including any logo file you add. Nothing is uploaded to us." },
+    { "q": "Does it use AI?", "a": "Only optionally. The palette, typography and guide are local and deterministic; the brand voice uses your own Gemini key, sent directly from your browser." },
+    { "q": "What does Pro cost?", "a": "$22 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + a local brand kit (palette, type, guide) that never uploads your assets, without a cloud brand file or a per-seat subscription.",
+  "keywords": ["brand kit", "brand guide", "palette", "typography", "logo", "brand assets", "small business", "local", "privacy"],
+  "jsonldType": "SoftwareApplication",
+  "social": "BrandKit: palette, typography and a brand guide from a seed colour, $22 once, local-first.",
+  "ai": "Google Gemini (bring your own key, optional)",
+  "crossLinks": [
+    { "name": "ShotSmith (BYOK image generation)", "url": "", "note": "link added at release" }
+  ]
+}
